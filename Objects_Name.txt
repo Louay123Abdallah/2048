@@ -1,0 +1,8 @@
+best_score:bss
+button_help:help
+button_play:play
+current_score:crs
+matrix:mat
+number_generated:ng
+number_of_helps:nbh
+position_of_the_number:pn
